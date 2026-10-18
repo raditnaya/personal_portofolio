@@ -450,9 +450,15 @@ body.dark-theme .tab {
   font-size: 2rem;
 }
 
-.projek {
+.halaman-projek {
   min-height: calc(100vh - 150px);
-  padding-bottom: 60px;
+  padding-bottom: 40px;
+}
+
+.halaman-projek h1 {
+  text-align: center;
+  padding: 10px;
+  font-size: 2rem;
 }
 
 .daftar-projek {
