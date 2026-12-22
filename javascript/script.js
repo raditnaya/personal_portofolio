@@ -57,8 +57,9 @@ const formEmail = document.getElementById("formEmail");
 // menu tarik-turun
 select.addEventListener("click", (e) => {
   e.stopPropagation();
-  opsiTema.classList.toggle("tampil");
-  select.classList.toggle("active");
+  const isOpen = opsiTema.classList.toggle("tampil");
+  select.classList.toggle("active", isOpen);
+  select.setAttribute("aria-expanded", isOpen);
 });
 // end menu tarik-turun
 
@@ -66,6 +67,8 @@ select.addEventListener("click", (e) => {
 document.addEventListener("click", (e) => {
   if (!opsiTema.contains(e.target) && !select.contains(e.target)) {
     opsiTema.classList.remove("tampil");
+    select.classList.remove("active");
+    select.setAttribute("aria-expanded", "false");
   }
 });
 // end menutup ketika di luar menu tari-turun
@@ -74,6 +77,8 @@ document.addEventListener("click", (e) => {
 temaSun.addEventListener("click", () => {
   document.body.classList.remove("dark-theme");
   opsiTema.classList.remove("tampil");
+  select.classList.remove("active");
+  select.setAttribute("aria-expanded", "false");
 });
 // end mode terang
 
@@ -81,6 +86,8 @@ temaSun.addEventListener("click", () => {
 temaMoon.addEventListener("click", () => {
   document.body.classList.add("dark-theme");
   opsiTema.classList.remove("tampil");
+  select.classList.remove("active");
+  select.setAttribute("aria-expanded", "false");
 });
 // end mode gelap
 
@@ -95,6 +102,8 @@ temaSystem.addEventListener("click", () => {
   }
 
   opsiTema.classList.remove("tampil");
+  select.classList.remove("active");
+  select.setAttribute("aria-expanded", "false");
 });
 // end mode bawaan
 

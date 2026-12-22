@@ -29,6 +29,18 @@ main {
   flex: 1;
 }
 
+/* judul */
+.pemrograman h2,
+.projek h2,
+.contact h2 {
+  text-align: center;
+  color: #1a1a1a;
+  padding: 20px;
+  padding-top: 60px;
+  font-size: 2rem;
+}
+/* end judul */
+
 /* header */
 .header {
   position: sticky;
@@ -145,7 +157,15 @@ main {
 }
 /* header end */
 
-/* tema gelap*/
+/* ~ tema gelap ~ */
+
+/* judul */
+body.dark-theme .pemrograman h2,
+body.dark-theme .projek h2,
+body.dark-theme .contact h2 {
+  color: #f8fafc;
+}
+/* end judul */
 
 /* header */
 body.dark-theme .header {
@@ -304,7 +324,7 @@ body.dark-theme .footer-icon i,
 body.dark-theme .tab {
   color: #f8fafc;
 }
-/* end tema gelap */
+/* ~ end tema gelap ~ */
 
 /* article */
 .article {
@@ -615,8 +635,8 @@ textarea:focus {
 .form-contact button {
   margin-bottom: 30px;
   margin-top: 10px;
-  background-color: #16a34a;
-  color: #f7fafc;
+  background-color: #15803d;
+  color: #ffffff;
   border: none;
   padding: 4px;
   width: 300px;
@@ -631,7 +651,7 @@ textarea:focus {
   top: 80px;
   left: 50%;
   transform: translateX(-50%);
-  background-color: #16a34a;
+  background-color: #15803d;
   color: #ffffff;
   padding: 12px 20px;
   border-radius: 8px;
