@@ -868,9 +868,8 @@ textarea:focus {
 }
 
 .hilang-scroll {
-  opacity: 0 !important;
-  animation: hidden !important;
-  visibility: hidden !important;
+  opacity: 0;
+  transform: translateY(12px);
 }
 
 .tampil-scroll {
