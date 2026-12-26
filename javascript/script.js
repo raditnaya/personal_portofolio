@@ -148,7 +148,7 @@ document.querySelectorAll("#profilImg, #aboutMe, #aboutI, #skillPemrograman, #ba
 
 // animasi ketikan
 const halo = "Halo";
-const sapaanHtml = ` <img src="./img/waving-hand.gif" alt="emoji melambai-lambai" class="emoji-melambai-lambai"/>`;
+const sapaanHtml = ` <img src="./img/waving-hand.webp" alt="emoji melambai-lambai" class="emoji-melambai-lambai"/>`;
 const deskripsiSaya =
   " Saya Naya, seorang siswa PPLG dari SMKN 2 Magelang yang memiliki ketertarikan besar dalam dunia pengembangan perangkat lunak. Saat ini saya menguasai beberapa teknologi web dasar dan terus menantang diri untuk mempelajari bahasa pemrograman baru guna memperluas keahlian saya.";
 
