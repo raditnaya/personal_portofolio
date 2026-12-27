@@ -370,6 +370,10 @@ body.dark-theme .tab {
   display: inline-block;
 }
 
+#aboutI {
+  min-height: 140px;
+}
+
 #teksDeskripsi {
   font-size: 1rem;
   display: inline;
@@ -384,7 +388,7 @@ body.dark-theme .tab {
 }
 
 .emoji-melambai-lambai {
-  width: 45px;
+  width: 32px;
   height: auto;
 }
 /* article end */
@@ -691,7 +695,7 @@ textarea:focus {
 }
 /* end footer */
 
-/* responsif */
+/* ~ responsif ~ */
 @media screen and (max-width: 768px) {
   /* header */
   .navbar {
@@ -739,6 +743,10 @@ textarea:focus {
     max-width: 300px;
     height: auto;
     object-fit: cover;
+  }
+
+  #aboutI {
+    min-height: 180px;
   }
 
   .animasi-article {
@@ -827,9 +835,10 @@ textarea:focus {
   }
   /* end footer */
 }
-/* end responsif */
+/* ~ end responsif ~ */
 
-/* animasi */
+/* ~ animasi ~ */
+
 /* animasi img */
 @keyframes tracking-in-expand-fwd {
   0% {
@@ -922,4 +931,5 @@ textarea:focus {
   }
 }
 /* end animasi notif emai */
-/* end animasi */
+
+/* ~ end animasi ~ */
