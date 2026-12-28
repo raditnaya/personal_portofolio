@@ -746,7 +746,7 @@ textarea:focus {
   }
 
   #aboutI {
-    min-height: 180px;
+    min-height: 240px;
   }
 
   .animasi-article {
@@ -931,5 +931,20 @@ textarea:focus {
   }
 }
 /* end animasi notif emai */
+
+/* animasi img & kalimat about */
+@keyframes masukHalus {
+  0%{
+    transform: translateY(12px);
+  }
+  100%{
+    transform: translateY(0);
+  }
+}
+
+.animasi-atas {
+  animation: masukHalus 0.4s ease-in-out forwards;
+}
+/* end animasi img & kalimat about */
 
 /* ~ end animasi ~ */

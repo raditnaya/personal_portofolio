@@ -150,7 +150,7 @@ document
 
 // animasi ketikan
 const halo = "Halo";
-const sapaanHtml = ` <img src="./img/waving-hand.webp" alt="emoji melambai-lambai" class="emoji-melambai-lambai"/>`;
+const sapaanHtml = ` <img src="./img/waving-hand.webp" alt="emoji melambai-lambai" class="emoji-melambai-lambai" width="32" height="32" />`;
 const deskripsiSaya =
   " Saya Naya, seorang siswa PPLG dari SMKN 2 Magelang yang memiliki ketertarikan besar dalam dunia pengembangan perangkat lunak. Saat ini saya menguasai beberapa teknologi web dasar dan terus menantang diri untuk mempelajari bahasa pemrograman baru guna memperluas keahlian saya.";
 
@@ -240,3 +240,25 @@ formEmail.addEventListener("submit", (e) => {
     });
 });
 // end notif email
+
+// animasi img & kalimat about 
+let sudahDiScroll = false;
+window.addEventListener("scroll", () => {
+  if (window.scrollY > 50) sudahDiScroll = true;
+}, { passive: true });
+
+const observerAtas = new IntersectionObserver((items) => {
+  items.forEach((subjek) => {
+    if (!sudahDiScroll) return;
+
+    if (subjek.isIntersecting) {
+      subjek.target.classList.add("animasi-atas");
+    } else {
+      subjek.target.classList.remove("animasi-atas");
+    }
+  });
+}, scrollImg);
+
+document.querySelectorAll("#profilImg, #aboutI").forEach((el) => { observerAtas.observe(el);
+});
+// end animasi img & kalimat about
