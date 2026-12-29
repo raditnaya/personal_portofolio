@@ -742,11 +742,12 @@ textarea:focus {
     width: 100%;
     max-width: 300px;
     height: auto;
+    aspect-ratio: 1 / 1;
     object-fit: cover;
   }
 
   #aboutI {
-    min-height: 240px;
+    min-height: 300px;
   }
 
   .animasi-article {
@@ -773,6 +774,7 @@ textarea:focus {
     height: auto;
     object-fit: contain;
     flex-shrink: 0;
+    aspect-ratio: 1 / 1;
   }
   /* end pemrograman */
 
