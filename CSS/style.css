@@ -78,6 +78,10 @@ main {
 
 .menu-tarik-turun {
   display: flex;
+  width: 36px;
+  height: 36px;
+  justify-content: center;
+  align-items: center;
   background-color: transparent;
   border: none;
   cursor: pointer;
@@ -352,6 +356,11 @@ body.dark-theme .tab {
   flex-shrink: 0;
 }
 
+.about {
+  width: 100%;
+  max-width: 600px;
+}
+
 .about h1 {
   text-align: center;
   color: #1a1a1a;
@@ -371,7 +380,10 @@ body.dark-theme .tab {
 }
 
 #aboutI {
-  min-height: 140px;
+  display: block;
+  width: 100%;
+  min-height: 150px;
+  text-align: center;
 }
 
 #teksDeskripsi {
@@ -537,6 +549,7 @@ body.dark-theme .tab {
 
 .tag-projek {
   display: flex;
+  min-height: 28px;
   gap: 6px;
   flex-wrap: wrap;
   margin-bottom: 15px;
@@ -693,6 +706,16 @@ textarea:focus {
   margin-left: 3px;
   padding: 2px;
 }
+
+.footer-icon a {
+  min-height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px;
+  min-width: 40px;
+  text-decoration: none;
+}
 /* end footer */
 
 /* ~ responsif ~ */
@@ -741,7 +764,6 @@ textarea:focus {
   .profil-img {
     width: 100%;
     max-width: 300px;
-    height: auto;
     aspect-ratio: 1 / 1;
     object-fit: cover;
   }
@@ -829,11 +851,6 @@ textarea:focus {
 
   .footer-icon {
     gap: 2px;
-  }
-
-  .footer-icon a {
-    padding: 2px;
-    min-width: 40px;
   }
   /* end footer */
 }
@@ -936,10 +953,10 @@ textarea:focus {
 
 /* animasi img & kalimat about */
 @keyframes masukHalus {
-  0%{
+  0% {
     transform: translateY(12px);
   }
-  100%{
+  100% {
     transform: translateY(0);
   }
 }
